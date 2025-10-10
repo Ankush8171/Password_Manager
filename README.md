@@ -1,8 +1,27 @@
+
+🚀 Built a Password Manager using React featuring secure credential storage and modern UI interactions.
+
+Implemented Edit, Delete, and Copy functionalities for saved passwords.
+
+Used UUID for generating unique IDs and Lordicon animations to enhance UI experience.
+
+Integrated React-Toastify for sleek and responsive notifications.
+
+💡 Focused on building a clean, interactive, and user-friendly experience with modern React practices.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
+
+
+
+
+
+
+
+
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
